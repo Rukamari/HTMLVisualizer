@@ -1,6 +1,10 @@
-# HTMLNodeMapper
+# HTMLVisualizer
 
-**HTMLNodeMapper** is a web-based tool that generates an interactive graph representation of an HTML document’s structure. It visualizes elements, styles, scripts, and relationships between them, helping users understand and analyze the HTML hierarchy.
+> # Archived: 12/05/26
+>
+> There are plenty of tools that do this better and fox existing codebases rather than just single files. Oh well.
+
+**HTMLVisualizer** is a web-based tool that generates an interactive graph representation of an HTML document’s structure. It visualizes elements, styles, scripts, and relationships between them, helping users understand and analyze the HTML hierarchy.
 
 ## Features
 
