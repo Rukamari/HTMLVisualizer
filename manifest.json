@@ -1,6 +1,6 @@
 {
-  "name": "HTMLNodeMapper",
-  "short_name": "HTMLNodeMapper",
+  "name": "HTMLVisualizer",
+  "short_name": "HTMLVisualizer",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

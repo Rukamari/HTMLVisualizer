@@ -22,7 +22,7 @@
 
 ## Installation
 
-No installation required. Open HTMLNodeMapper.html in a browser, or use the GitHub Pages.
+No installation required. Open HTMLVisualizer.html in a browser, or use the GitHub Pages.
 
 ## Usage
 

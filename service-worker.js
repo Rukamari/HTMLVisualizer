@@ -2,8 +2,8 @@ self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open("v1").then((cache) => {
       return cache.addAll([
-        "/HTMLNodeMapper/",
-        "/HTMLNodeMapper/index.html"
+        "/HTMLVisualizer/",
+        "/HTMLVisualizer/index.html"
       ]);
     })
   );
