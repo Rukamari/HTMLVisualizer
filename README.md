@@ -1,6 +1,6 @@
 # HTMLVisualizer
 
-> # Archived: 12/05/26
+> ## Archived: 12/05/26
 >
 > There are plenty of tools that do this better and fox existing codebases rather than just single files. Oh well.
 
